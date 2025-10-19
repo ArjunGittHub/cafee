@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Feather & Flame Café</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body class="font-sans bg-white text-gray-800">
+  <!-- Header -->
+  <header class="flex justify-between items-center p-4 shadow-md sticky top-0 bg-white z-10">
+    <h1 class="text-2xl font-bold text-red-600">Feather & Flame</h1>
+    <nav class="space-x-4">
+      <a href="#about" class="hover:text-red-500">About</a>
+      <a href="#menu" class="hover:text-red-500">Menu</a>
+      <a href="#contact" class="hover:text-red-500">Contact</a>
+      <a href="#order" class="bg-red-500 text-white px-4 py-2 rounded-full">Order Now</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="text-center bg-cover bg-center py-24 text-white" style="background-image: url('rum.jpg');">
+    <h1 class="text-4xl font-bold mb-4">Crispy • Juicy • Legendary</h1>
+    <p class="text-lg mb-6">Good food meets good mood</p>
+    <a href="#order" class="bg-red-500 text-white text-lg px-6 py-3 rounded-full">Start Your Order</a>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="py-16 px-6 text-center max-w-3xl mx-auto">
+    <h2 class="text-3xl font-semibold mb-4">About Us</h2>
+    <p class="text-gray-600 leading-relaxed">
+      Welcome to Feather and Flame, where good food meets good mood! We’re all about serving fresh, flavorful dishes made with love — from crispy bites to creamy coffees. Every plate is crafted with care, every sip brewed to perfection. Step in, slow down, and savor the taste of happiness — right here at your favorite neighborhood café.
+    </p>
+  </section>
+
+  <!-- Menu -->
+  <section id="menu" class="bg-gray-50 py-16 px-6">
+    <h2 class="text-3xl font-semibold text-center mb-8">Our Menu</h2>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+      <div class="overflow-hidden shadow-md rounded-lg">
+        <img src="bbq.jpg" alt="BBQ Pork and Onion" class="h-56 w-full object-cover" />
+        <div class="p-4">
+          <h3 class="text-xl font-semibold mb-2">BBQ Pork and Onion</h3>
+          <p class="text-gray-600 mb-3">Juicy BBQ pork with golden onions — a classic smoky delight.</p>
+          <a href="#order" class="bg-red-500 text-white px-4 py-2 rounded-full">Order Now</a>
+        </div>
+      </div>
+      <div class="overflow-hidden shadow-md rounded-lg">
+        <img src="https://images.unsplash.com/photo-1511690743698-d9d85f2fbf38?auto=format&fit=crop&w=800&q=80" alt="Garden Party" class="h-56 w-full object-cover" />
+        <div class="p-4">
+          <h3 class="text-xl font-semibold mb-2">Garden Party</h3>
+          <p class="text-gray-600 mb-3">Elegant, earthy, and exquisitely fresh.</p>
+          <a href="#order" class="bg-red-500 text-white px-4 py-2 rounded-full">Order Now</a>
+        </div>
+      </div>
+      <div class="overflow-hidden shadow-md rounded-lg">
+        <img src="dessert.jpg" alt="Desserts" class="h-56 w-full object-cover" />
+        <div class="p-4">
+          <h3 class="text-xl font-semibold mb-2">Desserts</h3>
+          <p class="text-gray-600 mb-3">Sweet symphony of flavors, beautifully served.</p>
+          <a href="#order" class="bg-red-500 text-white px-4 py-2 rounded-full">More Offers</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-16 text-center">
+    <h2 class="text-3xl font-semibold mb-6">Contact & Timings</h2>
+    <ul class="space-y-2 text-gray-700">
+      <li>Monday: 10am - 12am</li>
+      <li>Tuesday - Thursday: 9AM - 10PM</li>
+      <li>Friday - Saturday: 12PM - 1AM</li>
+      <li>Sunday: Sip and Art</li>
+    </ul>
+    <p class="mt-6">📍 Visit us or share your art with <strong>#LatteArtAtFeatherAndFlame</strong></p>
+    <p class="mt-2">🌐 <a href="http://www.FeatherAndFlame.com/" class="text-red-500 underline">www.featherandflame.com</a></p>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-gray-400 text-center py-6">
+    <p>© 2025 Feather and Flame | Created by G.O.A.T</p>
+    <div class="space-x-2 mt-2">
+      <a href="http://www.adobe.com/legal/terms.html" class="underline">Terms of Service</a>
+      <a href="http://www.adobe.com/go/privacy" class="underline">Privacy Policy</a>
+    </div>
+  </footer>
+</body>
+</html>
